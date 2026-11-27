@@ -2,14 +2,14 @@ Undershell adds desktop widgets to a Wayland session. It places them above
 the wallpaper and below normal windows. Use this page to get started and
 find the guide for the part of the desktop you want to customize.
 
-## Get started
+## Walkthroughs
 
-1. Find a package for your distribution in the [latest release](https://github.com/EternalSelf-2328/undershell/releases/latest)
-   and follow the [installation and startup guide](https://github.com/EternalSelf-2328/undershell/blob/main/docs/INSTALL.md).
-2. Once Undershell is running, open the widget gallery with `undershell msg gallery`.
-   Use `undershell msg edit` to toggle the editor.
+- [Quick Start](https://github.com/EternalSelf-2328/undershell/wiki/Quick-Start) walks through installation and adding your first widget.
+- [Your First Scene](https://github.com/EternalSelf-2328/undershell/wiki/Your-First-Scene) shows how to animate, save, and share a layout.
+- [Wallpaper Depth](https://github.com/EternalSelf-2328/undershell/wiki/Wallpaper-Depth) shows how to put a widget behind a subject in a still image.
+- [Troubleshooting](https://github.com/EternalSelf-2328/undershell/wiki/Troubleshooting) covers startup, missing widgets, and audio.
 
-## Find a guide
+## Reference guides
 
 | What you want to do | Guide |
 | --- | --- |
@@ -21,8 +21,6 @@ find the guide for the part of the desktop you want to customize.
 
 ## Get help or contribute
 
-- For startup problems, check the [session and service instructions](https://github.com/EternalSelf-2328/undershell/blob/main/docs/INSTALL.md).
-  If Undershell is running, `undershell msg status` reports its widgets, frame rate, audio, and depth status.
 - [Open an issue](https://github.com/EternalSelf-2328/undershell/issues/new) for a bug or feature request.
   For bugs, include the Undershell version, distribution, compositor, and steps to reproduce it.
 - [Build and test the project](https://github.com/EternalSelf-2328/undershell/blob/main/docs/DEVELOPMENT.md)
